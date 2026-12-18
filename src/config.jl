@@ -1,0 +1,1 @@
+const LRU_CACHE_SIZE = 32

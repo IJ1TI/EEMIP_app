@@ -1,0 +1,7 @@
+/Manifest*.toml
+.theia/
+deployment/app/
+dev/
+.github/
+/Project_*.toml
+deployment/Manifest.toml
