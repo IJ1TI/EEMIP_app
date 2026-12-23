@@ -1,0 +1,5 @@
+[deps]
+EEMIP_app = "f3d36d24-c321-44c8-92a8-51382e427ea2"
+
+[sources]
+EEMIP_app = {path = ".."}
