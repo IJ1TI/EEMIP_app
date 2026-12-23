@@ -180,6 +180,7 @@ function eemp_menu(path::String)
                 export_to_xlsx(ds, get_xlsx_path(ds))
             end 
         end 
+        @info "XLSX exported"
         btn_XLSX.buttoncolor[] = buff
     end
 

@@ -14,7 +14,7 @@ HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
 LRUCache = "8ac3fa9e-de4c-5943-b1dc-09c6b5f20637"
 
 [sources]
-XLSX_ext = {rev = "main", url = "https://github.com/IJ1TI/XLSX_ext.jl.git"}
+EEMIP_app = {rev = "main", url = "https://github.com/IJ1TI/EEMIP_base.git"}
 
 [compat]
 ArgParse = "1.2.0"
