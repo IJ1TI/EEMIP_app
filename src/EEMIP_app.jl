@@ -37,6 +37,10 @@ positional `path` to the dataset root) and launches the interactive menu via
 [`eemp_menu`](@ref).
 """
 function @main(ARGS)
+
+    # AMD graphic cards fix 
+    set_theme!(Lines = (joinstyle = :round,))    
+
     parsed_args = parse_args(ARGS, s)
     eemp_menu(parsed_args["path"])
     return nothing
